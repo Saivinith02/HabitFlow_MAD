@@ -1,9 +1,12 @@
-# Java heap dumps
-*.hprof
-local.properties
+*
 
 !app/
 !build/
 !gradle/
 
-java_pid68316.hprof
+.DS_Store
+
+local.properties
+*.hprof
+.gradle/
+.idea/

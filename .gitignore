@@ -1,0 +1,7 @@
+# Java heap dumps
+*.hprof
+local.properties
+
+!app/
+!build/
+!gradle/

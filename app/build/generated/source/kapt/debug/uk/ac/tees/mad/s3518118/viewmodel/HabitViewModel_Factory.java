@@ -1,0 +1,43 @@
+package uk.ac.tees.mad.s3518118.viewmodel;
+
+import dagger.internal.DaggerGenerated;
+import dagger.internal.Factory;
+import dagger.internal.QualifierMetadata;
+import dagger.internal.ScopeMetadata;
+import javax.annotation.processing.Generated;
+import javax.inject.Provider;
+import uk.ac.tees.mad.s3518118.data.repository.HabitRepository;
+
+@ScopeMetadata
+@QualifierMetadata
+@DaggerGenerated
+@Generated(
+    value = "dagger.internal.codegen.ComponentProcessor",
+    comments = "https://dagger.dev"
+)
+@SuppressWarnings({
+    "unchecked",
+    "rawtypes",
+    "KotlinInternal",
+    "KotlinInternalInJava"
+})
+public final class HabitViewModel_Factory implements Factory<HabitViewModel> {
+  private final Provider<HabitRepository> habitRepositoryProvider;
+
+  public HabitViewModel_Factory(Provider<HabitRepository> habitRepositoryProvider) {
+    this.habitRepositoryProvider = habitRepositoryProvider;
+  }
+
+  @Override
+  public HabitViewModel get() {
+    return newInstance(habitRepositoryProvider.get());
+  }
+
+  public static HabitViewModel_Factory create(Provider<HabitRepository> habitRepositoryProvider) {
+    return new HabitViewModel_Factory(habitRepositoryProvider);
+  }
+
+  public static HabitViewModel newInstance(HabitRepository habitRepository) {
+    return new HabitViewModel(habitRepository);
+  }
+}

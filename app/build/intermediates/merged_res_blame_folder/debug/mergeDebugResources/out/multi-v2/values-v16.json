@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "uk.ac.tees.mad.s3518118.app-mergeDebugResources-80:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/Users/saiganeshreddykolan/AndroidStudioProjects/MyApplication/gradle/caches/8.13/transforms/e8849abcde829190ebe763f43dab1d1b/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}
